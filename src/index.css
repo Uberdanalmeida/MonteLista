@@ -145,12 +145,34 @@ span {
     flex: 1;
     min-height: 0;
     max-height: none;
+    width: 290px;
+    max-width: 100%;
   }
 
   .input-group {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 290px;
+    max-width: 100%;
+  }
+
+  .input-group input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .input-group .bot {
+    flex: none;
+  }
+
+  .product {
+    padding: 0 5px;
+  }
+
+  #prg,
+  #btn {
+    margin: 0;
   }
 
   input,
