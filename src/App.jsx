@@ -24,10 +24,12 @@ function App() {
     <>
       <div className="apliction">
         <h1>Lista de Compras</h1>
-        <input type="text" name="" id="" placeholder="Produto..." ref={teste} />
-        <button onClick={clicou} className="bot">
-          Adicionar
-        </button>
+        <div className="input-group">
+          <input type="text" name="" id="" placeholder="Produto..." ref={teste} />
+          <button onClick={clicou} className="bot">
+            Adicionar
+          </button>
+        </div>
 
         <div className="lista-produtos">
           {produtos.map((produto) => (
