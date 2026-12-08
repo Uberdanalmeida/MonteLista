@@ -147,6 +147,12 @@ span {
     max-height: none;
   }
 
+  .input-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
   input,
   .bot {
     background-color: #fff;
